@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { SERVICES } from '../constants';
 import * as Icons from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 export function ServicesSection() {
   return (
@@ -13,7 +14,7 @@ export function ServicesSection() {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {SERVICES.map((service, index) => {
           const IconComponent = (Icons as any)[service.icon];
           return (
@@ -32,6 +33,11 @@ export function ServicesSection() {
               <p className="text-slate-600 text-sm leading-relaxed">
                 {service.description}
               </p>
+              {service.id === 'test-prep' && (
+                <Link to="/exam-coaching" className="inline-flex items-center gap-1 text-brand-blue text-xs font-bold mt-4 hover:gap-2 transition-all">
+                  Learn More <Icons.ChevronRight size={14} />
+                </Link>
+              )}
             </motion.div>
           );
         })}

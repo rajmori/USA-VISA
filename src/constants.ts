@@ -14,20 +14,6 @@ export const DESTINATIONS: Destination[] = [
     image: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80&w=800',
     description: 'High-quality education with a welcoming culture and strong PR pathways.',
     benefits: ['Affordable Tuition', 'Post-Grad Work Permit', 'Safe Environment']
-  },
-  {
-    id: 'uk',
-    name: 'Study in UK',
-    image: 'https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&q=80&w=800',
-    description: 'Rich academic heritage and globally recognized degrees in a shorter duration.',
-    benefits: ['World-class Heritage', '2-Year Graduate Route', 'Intensive Courses']
-  },
-  {
-    id: 'australia',
-    name: 'Study in Australia',
-    image: 'https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?auto=format&fit=crop&q=80&w=800',
-    description: 'Excellent research facilities and a high standard of living in a vibrant setting.',
-    benefits: ['Research Excellence', 'Great Lifestyle', 'Part-time Work Rights']
   }
 ];
 
@@ -36,25 +22,56 @@ export const SERVICES: Service[] = [
     id: 'counseling',
     title: 'Career Counseling',
     description: 'Expert guidance to help you choose the right path based on your profile and goals.',
-    icon: 'Compass'
+    icon: 'Compass',
+    features: [
+      'Personalized profile assessment',
+      'Career path mapping',
+      'University shortlisting'
+    ]
   },
   {
     id: 'admission',
     title: 'University Admission',
     description: 'End-to-end support for applications to top global universities.',
-    icon: 'GraduationCap'
+    icon: 'GraduationCap',
+    features: [
+      'Application strategy & review',
+      'SOP & LOR editing',
+      'Scholarship assistance'
+    ]
   },
   {
     id: 'visa',
     title: 'Visa Assistance',
     description: 'Expert documentation and interview prep for high visa success rates.',
-    icon: 'FileCheck'
+    icon: 'FileCheck',
+    features: [
+      'Document verification',
+      'Mock visa interviews',
+      'Financial documentation support'
+    ]
+  },
+  {
+    id: 'test-prep',
+    title: 'IELTS & TOEFL Prep',
+    description: 'Comprehensive coaching and mock tests to help you achieve your target scores.',
+    icon: 'BookOpen',
+    features: [
+      'Certified expert trainers',
+      'Regular mock tests',
+      'Personalized feedback sessions'
+    ]
   },
   {
     id: 'finance',
     title: 'Financial Guidance',
     description: 'Support for education loans, scholarships, and financial documentation.',
-    icon: 'Banknote'
+    icon: 'Banknote',
+    features: [
+      'Education loan assistance',
+      'Scholarship identification',
+      'Fund management advice'
+    ]
   }
 ];
 

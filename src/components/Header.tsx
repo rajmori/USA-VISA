@@ -18,6 +18,7 @@ export function Header() {
     { name: 'Home', path: '/' },
     { name: 'About', path: '/about' },
     { name: 'Services', path: '/services' },
+    { name: 'Exam Coaching', path: '/exam-coaching' },
     { name: 'Destinations', path: '/destinations' },
     { name: 'Testimonials', path: '/testimonials' },
     { name: 'Contact', path: '/contact' },

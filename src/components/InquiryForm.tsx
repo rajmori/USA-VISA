@@ -67,9 +67,6 @@ export function InquiryForm({ className, title = "Book Free Consultation", compa
             <option value="">Preferred Destination</option>
             <option value="usa">USA</option>
             <option value="canada">Canada</option>
-            <option value="uk">UK</option>
-            <option value="australia">Australia</option>
-            <option value="other">Other</option>
           </select>
           <select
             required

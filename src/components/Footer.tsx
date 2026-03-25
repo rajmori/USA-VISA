@@ -29,6 +29,7 @@ export function Footer() {
           <ul className="space-y-4 text-sm">
             <li><Link to="/about" className="hover:text-white transition-colors">About Us</Link></li>
             <li><Link to="/services" className="hover:text-white transition-colors">Our Services</Link></li>
+            <li><Link to="/exam-coaching" className="hover:text-white transition-colors">Exam Coaching</Link></li>
             <li><Link to="/destinations" className="hover:text-white transition-colors">Study Destinations</Link></li>
             <li><Link to="/testimonials" className="hover:text-white transition-colors">Success Stories</Link></li>
             <li><Link to="/contact" className="hover:text-white transition-colors">Contact Us</Link></li>
@@ -41,9 +42,6 @@ export function Footer() {
           <ul className="space-y-4 text-sm">
             <li><Link to="/destinations/usa" className="hover:text-white transition-colors">Study in USA</Link></li>
             <li><Link to="/destinations/canada" className="hover:text-white transition-colors">Study in Canada</Link></li>
-            <li><Link to="/destinations/uk" className="hover:text-white transition-colors">Study in UK</Link></li>
-            <li><Link to="/destinations/australia" className="hover:text-white transition-colors">Study in Australia</Link></li>
-            <li><Link to="/destinations/germany" className="hover:text-white transition-colors">Study in Germany</Link></li>
           </ul>
         </div>
 

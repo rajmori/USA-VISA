@@ -2,6 +2,7 @@ import React from 'react';
 import { SERVICES } from '../constants';
 import * as Icons from 'lucide-react';
 import { InquiryForm } from '../components/InquiryForm';
+import { Link } from 'react-router-dom';
 
 export function Services() {
   return (
@@ -26,19 +27,20 @@ export function Services() {
                   <div className="space-y-4">
                     <h3 className="text-2xl font-bold text-brand-navy">{service.title}</h3>
                     <p className="text-slate-600 leading-relaxed">
-                      {service.description} We provide detailed guidance on university selection, application processes, and documentation requirements to ensure your profile stands out.
+                      {service.description}
                     </p>
                     <ul className="space-y-2">
-                      <li className="flex items-center gap-2 text-sm text-slate-700">
-                        <Icons.Check className="text-brand-teal" size={16} /> Personalized profile assessment
-                      </li>
-                      <li className="flex items-center gap-2 text-sm text-slate-700">
-                        <Icons.Check className="text-brand-teal" size={16} /> Document verification and editing
-                      </li>
-                      <li className="flex items-center gap-2 text-sm text-slate-700">
-                        <Icons.Check className="text-brand-teal" size={16} /> Regular follow-ups with universities
-                      </li>
+                      {service.features.map((feature, idx) => (
+                        <li key={idx} className="flex items-center gap-2 text-sm text-slate-700">
+                          <Icons.Check className="text-brand-teal" size={16} /> {feature}
+                        </li>
+                      ))}
                     </ul>
+                    {service.id === 'test-prep' && (
+                      <Link to="/exam-coaching" className="inline-flex items-center gap-2 text-brand-blue font-bold hover:gap-3 transition-all pt-2">
+                        View Coaching Details <Icons.ArrowRight size={18} />
+                      </Link>
+                    )}
                   </div>
                 </div>
               );

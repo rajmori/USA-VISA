@@ -5,6 +5,7 @@ import { Footer } from './components/Footer';
 import { Home } from './pages/Home';
 import { About } from './pages/About';
 import { Services } from './pages/Services';
+import { ExamCoaching } from './pages/ExamCoaching';
 import { DestinationDetail } from './pages/DestinationDetail';
 import { Contact } from './pages/Contact';
 import { useEffect } from 'react';
@@ -29,6 +30,7 @@ export default function App() {
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
             <Route path="/services" element={<Services />} />
+            <Route path="/exam-coaching" element={<ExamCoaching />} />
             <Route path="/destinations" element={<Home />} />
             <Route path="/destinations/:id" element={<DestinationDetail />} />
             <Route path="/testimonials" element={<Home />} />

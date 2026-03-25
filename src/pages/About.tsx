@@ -13,7 +13,7 @@ export function About() {
                 GlobalPath Study Abroad Consultancy was founded with a single mission: to provide transparent, expert, and personalized guidance to students aspiring for international education.
               </p>
               <p className="text-slate-600">
-                With over 15 years of experience, we have successfully guided thousands of students to their dream universities across the USA, Canada, UK, Australia, and Europe. Our team of certified counselors understands that every student's journey is unique.
+                With over 15 years of experience, we have successfully guided thousands of students to their dream universities across the USA and Canada. Our team of certified counselors understands that every student's journey is unique.
               </p>
               <div className="grid grid-cols-2 gap-6 pt-6">
                 <div className="flex items-center gap-3">

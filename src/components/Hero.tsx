@@ -25,7 +25,7 @@ export function Hero() {
               Your Trusted Partner for <span className="text-brand-blue">Studying Abroad</span>
             </h1>
             <p className="text-lg text-slate-600 leading-relaxed max-w-xl">
-              Get expert support for university admissions, student visas, SOPs, documentation, and interview preparation for the USA, Canada, UK, Australia, and more.
+              Get expert support for university admissions, student visas, SOPs, documentation, and interview preparation for the USA and Canada.
             </p>
             <div className="flex flex-wrap gap-4">
               <button className="btn-primary">Book Free Consultation</button>
