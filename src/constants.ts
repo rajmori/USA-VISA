@@ -1,4 +1,4 @@
-import { Destination, Service, Testimonial, FAQ } from './types';
+import { Destination, Service, Testimonial, FAQ, BlogPost } from './types';
 
 export const DESTINATIONS: Destination[] = [
   {
@@ -111,5 +111,38 @@ export const FAQS: FAQ[] = [
     id: '3',
     question: 'Do you provide SOP and LOR guidance?',
     answer: 'Yes, we provide comprehensive support in drafting and refining your Statement of Purpose and Letters of Recommendation.'
+  }
+];
+
+export const BLOG_POSTS: BlogPost[] = [
+  {
+    id: '1',
+    title: 'Top 10 Universities in USA for Computer Science',
+    excerpt: 'Discover the best institutions in the United States for pursuing your MS in CS, from MIT to Stanford.',
+    content: 'Full content here...',
+    image: 'https://images.unsplash.com/photo-1523050335102-c32509087440?auto=format&fit=crop&q=80&w=800',
+    date: 'March 15, 2026',
+    author: 'Admin',
+    category: 'Study in USA'
+  },
+  {
+    id: '2',
+    title: 'Canada Student Visa Process: A Step-by-Step Guide',
+    excerpt: 'Everything you need to know about applying for a Canadian Study Permit in 2026.',
+    content: 'Full content here...',
+    image: 'https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&q=80&w=800',
+    date: 'March 10, 2026',
+    author: 'Visa Expert',
+    category: 'Visa Guide'
+  },
+  {
+    id: '3',
+    title: 'IELTS vs TOEFL: Which Test Should You Take?',
+    excerpt: 'Comparing the two most popular English proficiency tests to help you decide which one is right for you.',
+    content: 'Full content here...',
+    image: 'https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&q=80&w=800',
+    date: 'March 5, 2026',
+    author: 'Language Trainer',
+    category: 'Exam Prep'
   }
 ];

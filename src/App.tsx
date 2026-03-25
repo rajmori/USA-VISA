@@ -6,6 +6,8 @@ import { Home } from './pages/Home';
 import { About } from './pages/About';
 import { Services } from './pages/Services';
 import { ExamCoaching } from './pages/ExamCoaching';
+import { Blog } from './pages/Blog';
+import { BlogPostDetail } from './pages/BlogPostDetail';
 import { DestinationDetail } from './pages/DestinationDetail';
 import { Contact } from './pages/Contact';
 import { useEffect } from 'react';
@@ -31,9 +33,10 @@ export default function App() {
             <Route path="/about" element={<About />} />
             <Route path="/services" element={<Services />} />
             <Route path="/exam-coaching" element={<ExamCoaching />} />
+            <Route path="/blog" element={<Blog />} />
+            <Route path="/blog/:id" element={<BlogPostDetail />} />
             <Route path="/destinations" element={<Home />} />
             <Route path="/destinations/:id" element={<DestinationDetail />} />
-            <Route path="/testimonials" element={<Home />} />
             <Route path="/contact" element={<Contact />} />
           </Routes>
         </div>

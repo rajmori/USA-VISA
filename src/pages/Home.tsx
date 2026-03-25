@@ -3,7 +3,7 @@ import { Hero } from '../components/Hero';
 import { DestinationCards } from '../components/DestinationCards';
 import { ServicesSection } from '../components/ServicesSection';
 import { ProcessTimeline } from '../components/ProcessTimeline';
-import { TestimonialsSection } from '../components/TestimonialsSection';
+import { BlogSection } from '../components/BlogSection';
 import { FAQSection } from '../components/FAQSection';
 import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -38,7 +38,7 @@ export function Home() {
       <DestinationCards />
       <ServicesSection />
       <ProcessTimeline />
-      <TestimonialsSection />
+      <BlogSection />
       <FAQSection />
 
       {/* Final CTA Banner */}

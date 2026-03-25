@@ -20,7 +20,7 @@ export function Header() {
     { name: 'Services', path: '/services' },
     { name: 'Exam Coaching', path: '/exam-coaching' },
     { name: 'Destinations', path: '/destinations' },
-    { name: 'Testimonials', path: '/testimonials' },
+    { name: 'Blog', path: '/blog' },
     { name: 'Contact', path: '/contact' },
   ];
 
